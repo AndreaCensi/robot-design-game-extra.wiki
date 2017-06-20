@@ -1,3 +1,3 @@
- **Instructions**: *[Click here](stench_gas/_edit) to edit the description for the [Stench Gas](http://robot-design.org/decks/3/cards/stench_gas.html) card.  Use regular [Markdown syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).  The lines containing the word "instructions" will be discarded*. 
+**Instructions**: *[Click here](stench_gas/_edit) to edit the description for the [Stench Gas](http://robot-design.org/decks/3/cards/stench_gas.html) card.  Use regular [Markdown syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).  The lines containing the word "instructions" will be discarded*.
 
 No content here yet.

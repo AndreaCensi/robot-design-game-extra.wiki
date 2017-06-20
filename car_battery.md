@@ -1,3 +1,3 @@
- **Instructions**: *[Click here](car_battery/_edit) to edit the description for the [Car Battery](http://robot-design.org/decks/3/cards/car_battery.html) card.  Use regular [Markdown syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).  The lines containing the word "instructions" will be discarded*. 
+**Instructions**: *[Click here](car_battery/_edit) to edit the description for the [Car Battery](http://robot-design.org/decks/3/cards/car_battery.html) card.  Use regular [Markdown syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).  The lines containing the word "instructions" will be discarded*.
 
 No content here yet.

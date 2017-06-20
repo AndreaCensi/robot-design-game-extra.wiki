@@ -1,3 +1,3 @@
- **Instructions**: *[Click here](research_card/_edit) to edit the description for the [Research card](http://robot-design.org/decks/3/cards/research_card.html) card.  Use regular [Markdown syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).  The lines containing the word "instructions" will be discarded*. 
+**Instructions**: *[Click here](research_card/_edit) to edit the description for the [Research card](http://robot-design.org/decks/3/cards/research_card.html) card.  Use regular [Markdown syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).  The lines containing the word "instructions" will be discarded*.
 
 No content here yet.
