@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](lake_michigan/_edit) to edit the description for the [Lake Michigan](http://robot-design.org/decks/3/cards/lake_michigan.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](lake_michigan/_edit) to edit the description for the [Lake Michigan](http://robot-design.org/decks/3/cards/lake_michigan.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](cloud/_edit) to edit the description for the [The Cloud](http://robot-design.org/decks/3/cards/cloud.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](cloud/_edit) to edit the description for the [The Cloud](http://robot-design.org/decks/3/cards/cloud.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](voice_synthetizer/_edit) to edit the description for the [Voice Synthetizer](http://robot-design.org/decks/3/cards/voice_synthetizer.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](voice_synthetizer/_edit) to edit the description for the [Voice Synthetizer](http://robot-design.org/decks/3/cards/voice_synthetizer.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](certified_movement_analyst/_edit) to edit the description for the [Certified Movement Analyst](http://robot-design.org/decks/3/cards/certified_movement_analyst.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](certified_movement_analyst/_edit) to edit the description for the [Certified Movement Analyst](http://robot-design.org/decks/3/cards/certified_movement_analyst.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

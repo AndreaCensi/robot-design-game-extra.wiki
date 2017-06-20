@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](lazy_graduate_student/_edit) to edit the description for the [Lazy Graduate Student](http://robot-design.org/decks/3/cards/lazy_graduate_student.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](lazy_graduate_student/_edit) to edit the description for the [Lazy Graduate Student](http://robot-design.org/decks/3/cards/lazy_graduate_student.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](mordor/_edit) to edit the description for the [Deliver some Jewelry](http://robot-design.org/decks/3/cards/mordor.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](mordor/_edit) to edit the description for the [Deliver some Jewelry](http://robot-design.org/decks/3/cards/mordor.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](gimball/_edit) to edit the description for the [Gimball](http://robot-design.org/decks/3/cards/gimball.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](gimball/_edit) to edit the description for the [Gimball](http://robot-design.org/decks/3/cards/gimball.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

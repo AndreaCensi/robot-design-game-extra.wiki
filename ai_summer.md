@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](ai_summer/_edit) to edit the description for the [AI Summer](http://robot-design.org/decks/3/cards/ai_summer.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](ai_summer/_edit) to edit the description for the [AI Summer](http://robot-design.org/decks/3/cards/ai_summer.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

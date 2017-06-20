@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](baby_sleep/_edit) to edit the description for the [Make a Baby Fall Asleep](http://robot-design.org/decks/3/cards/baby_sleep.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](baby_sleep/_edit) to edit the description for the [Make a Baby Fall Asleep](http://robot-design.org/decks/3/cards/baby_sleep.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](cashier/_edit) to edit the description for the [Supermarket Cashier](http://robot-design.org/decks/3/cards/cashier.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](cashier/_edit) to edit the description for the [Supermarket Cashier](http://robot-design.org/decks/3/cards/cashier.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

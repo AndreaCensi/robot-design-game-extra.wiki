@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](golem/_edit) to edit the description for the [Golem](http://robot-design.org/decks/3/cards/golem.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](golem/_edit) to edit the description for the [Golem](http://robot-design.org/decks/3/cards/golem.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

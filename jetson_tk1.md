@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](jetson_tk1/_edit) to edit the description for the [NVidia Jetson TK1](http://robot-design.org/decks/3/cards/jetson_tk1.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](jetson_tk1/_edit) to edit the description for the [NVidia Jetson TK1](http://robot-design.org/decks/3/cards/jetson_tk1.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](10watts/_edit) to edit the description for the [10 Watts](http://robot-design.org/decks/3/cards/10watts.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](10watts/_edit) to edit the description for the [10 Watts](http://robot-design.org/decks/3/cards/10watts.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

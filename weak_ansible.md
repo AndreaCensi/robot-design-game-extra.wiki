@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](weak_ansible/_edit) to edit the description for the [Weak Ansible](http://robot-design.org/decks/3/cards/weak_ansible.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](weak_ansible/_edit) to edit the description for the [Weak Ansible](http://robot-design.org/decks/3/cards/weak_ansible.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

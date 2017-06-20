@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](photodiode/_edit) to edit the description for the [Photodiode](http://robot-design.org/decks/3/cards/photodiode.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](photodiode/_edit) to edit the description for the [Photodiode](http://robot-design.org/decks/3/cards/photodiode.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](intent_detection/_edit) to edit the description for the [Intent Detector](http://robot-design.org/decks/3/cards/intent_detection.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](intent_detection/_edit) to edit the description for the [Intent Detector](http://robot-design.org/decks/3/cards/intent_detection.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

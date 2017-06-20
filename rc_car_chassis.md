@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](rc_car_chassis/_edit) to edit the description for the [RC Car Chassis](http://robot-design.org/decks/3/cards/rc_car_chassis.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](rc_car_chassis/_edit) to edit the description for the [RC Car Chassis](http://robot-design.org/decks/3/cards/rc_car_chassis.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

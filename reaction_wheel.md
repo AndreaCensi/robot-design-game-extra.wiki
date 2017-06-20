@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](reaction_wheel/_edit) to edit the description for the [Reaction Wheel](http://robot-design.org/decks/3/cards/reaction_wheel.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](reaction_wheel/_edit) to edit the description for the [Reaction Wheel](http://robot-design.org/decks/3/cards/reaction_wheel.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

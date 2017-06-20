@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](soccer/_edit) to edit the description for the [Play as a Goalie](http://robot-design.org/decks/3/cards/soccer.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](soccer/_edit) to edit the description for the [Play as a Goalie](http://robot-design.org/decks/3/cards/soccer.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

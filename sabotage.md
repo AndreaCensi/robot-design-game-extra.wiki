@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](sabotage/_edit) to edit the description for the [Sabotage a Military Base](http://robot-design.org/decks/3/cards/sabotage.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](sabotage/_edit) to edit the description for the [Sabotage a Military Base](http://robot-design.org/decks/3/cards/sabotage.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

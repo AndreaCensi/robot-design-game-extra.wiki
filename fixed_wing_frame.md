@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](fixed_wing_frame/_edit) to edit the description for the [Fixed Wing Frame](http://robot-design.org/decks/3/cards/fixed_wing_frame.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](fixed_wing_frame/_edit) to edit the description for the [Fixed Wing Frame](http://robot-design.org/decks/3/cards/fixed_wing_frame.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

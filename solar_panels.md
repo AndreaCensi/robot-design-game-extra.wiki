@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](solar_panels/_edit) to edit the description for the [Solar Panels](http://robot-design.org/decks/3/cards/solar_panels.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](solar_panels/_edit) to edit the description for the [Solar Panels](http://robot-design.org/decks/3/cards/solar_panels.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](notkansas/_edit) to edit the description for the [Not Kansas](http://robot-design.org/decks/3/cards/notkansas.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](notkansas/_edit) to edit the description for the [Not Kansas](http://robot-design.org/decks/3/cards/notkansas.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

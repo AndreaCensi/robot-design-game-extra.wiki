@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](puppetry_wires/_edit) to edit the description for the [Puppetry Wires](http://robot-design.org/decks/3/cards/puppetry_wires.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](puppetry_wires/_edit) to edit the description for the [Puppetry Wires](http://robot-design.org/decks/3/cards/puppetry_wires.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

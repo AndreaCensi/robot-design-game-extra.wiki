@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](mars_exploration_rover/_edit) to edit the description for the [Spirit / Opportunity](http://robot-design.org/decks/3/cards/mars_exploration_rover.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](mars_exploration_rover/_edit) to edit the description for the [Spirit / Opportunity](http://robot-design.org/decks/3/cards/mars_exploration_rover.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

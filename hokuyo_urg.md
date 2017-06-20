@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](hokuyo_urg/_edit) to edit the description for the [Hokuyo Range-Finder](http://robot-design.org/decks/3/cards/hokuyo_urg.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](hokuyo_urg/_edit) to edit the description for the [Hokuyo Range-Finder](http://robot-design.org/decks/3/cards/hokuyo_urg.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

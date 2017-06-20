@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](finger1/_edit) to edit the description for the [Finger](http://robot-design.org/decks/3/cards/finger1.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](finger1/_edit) to edit the description for the [Finger](http://robot-design.org/decks/3/cards/finger1.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

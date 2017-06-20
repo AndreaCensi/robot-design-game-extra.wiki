@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](flippers/_edit) to edit the description for the [Flippers](http://robot-design.org/decks/3/cards/flippers.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](flippers/_edit) to edit the description for the [Flippers](http://robot-design.org/decks/3/cards/flippers.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

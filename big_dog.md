@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](big_dog/_edit) to edit the description for the [Big Dog](http://robot-design.org/decks/3/cards/big_dog.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](big_dog/_edit) to edit the description for the [Big Dog](http://robot-design.org/decks/3/cards/big_dog.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

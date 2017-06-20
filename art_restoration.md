@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](art_restoration/_edit) to edit the description for the [Art Restoration](http://robot-design.org/decks/3/cards/art_restoration.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](art_restoration/_edit) to edit the description for the [Art Restoration](http://robot-design.org/decks/3/cards/art_restoration.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

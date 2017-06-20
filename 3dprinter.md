@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](3dprinter/_edit) to edit the description for the [3D Printer](http://robot-design.org/decks/3/cards/3dprinter.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](3dprinter/_edit) to edit the description for the [3D Printer](http://robot-design.org/decks/3/cards/3dprinter.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

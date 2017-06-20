@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](power_tether/_edit) to edit the description for the [Power Tether](http://robot-design.org/decks/3/cards/power_tether.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](power_tether/_edit) to edit the description for the [Power Tether](http://robot-design.org/decks/3/cards/power_tether.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](steerable_needle/_edit) to edit the description for the [Steerable Needle](http://robot-design.org/decks/3/cards/steerable_needle.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](steerable_needle/_edit) to edit the description for the [Steerable Needle](http://robot-design.org/decks/3/cards/steerable_needle.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

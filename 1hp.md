@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](1hp/_edit) to edit the description for the [1 hp (746 W)](http://robot-design.org/decks/3/cards/1hp.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](1hp/_edit) to edit the description for the [1 hp (746 W)](http://robot-design.org/decks/3/cards/1hp.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

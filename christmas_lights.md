@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](christmas_lights/_edit) to edit the description for the [Christmas Lights](http://robot-design.org/decks/3/cards/christmas_lights.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](christmas_lights/_edit) to edit the description for the [Christmas Lights](http://robot-design.org/decks/3/cards/christmas_lights.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

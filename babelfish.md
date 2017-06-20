@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](babelfish/_edit) to edit the description for the [Babelfish](http://robot-design.org/decks/3/cards/babelfish.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](babelfish/_edit) to edit the description for the [Babelfish](http://robot-design.org/decks/3/cards/babelfish.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

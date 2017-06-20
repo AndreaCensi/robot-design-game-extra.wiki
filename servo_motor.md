@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](servo_motor/_edit) to edit the description for the [Servo Motor](http://robot-design.org/decks/3/cards/servo_motor.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](servo_motor/_edit) to edit the description for the [Servo Motor](http://robot-design.org/decks/3/cards/servo_motor.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

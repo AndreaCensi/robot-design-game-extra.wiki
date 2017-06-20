@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](patient_care/_edit) to edit the description for the [Patient Care](http://robot-design.org/decks/3/cards/patient_care.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](patient_care/_edit) to edit the description for the [Patient Care](http://robot-design.org/decks/3/cards/patient_care.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

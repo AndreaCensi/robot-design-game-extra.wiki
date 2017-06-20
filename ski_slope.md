@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](ski_slope/_edit) to edit the description for the [Ski Slope](http://robot-design.org/decks/3/cards/ski_slope.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](ski_slope/_edit) to edit the description for the [Ski Slope](http://robot-design.org/decks/3/cards/ski_slope.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

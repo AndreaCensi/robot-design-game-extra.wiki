@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](mind_reading/_edit) to edit the description for the [Mind Reading](http://robot-design.org/decks/3/cards/mind_reading.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](mind_reading/_edit) to edit the description for the [Mind Reading](http://robot-design.org/decks/3/cards/mind_reading.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

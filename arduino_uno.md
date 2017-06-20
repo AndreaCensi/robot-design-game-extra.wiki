@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](arduino_uno/_edit) to edit the description for the [Arduino Uno](http://robot-design.org/decks/3/cards/arduino_uno.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](arduino_uno/_edit) to edit the description for the [Arduino Uno](http://robot-design.org/decks/3/cards/arduino_uno.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

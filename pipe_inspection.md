@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](pipe_inspection/_edit) to edit the description for the [Pipe Inspection](http://robot-design.org/decks/3/cards/pipe_inspection.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](pipe_inspection/_edit) to edit the description for the [Pipe Inspection](http://robot-design.org/decks/3/cards/pipe_inspection.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

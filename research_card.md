@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](research_card/_edit) to edit the description for the [Research card](http://robot-design.org/decks/3/cards/research_card.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](research_card/_edit) to edit the description for the [Research card](http://robot-design.org/decks/3/cards/research_card.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

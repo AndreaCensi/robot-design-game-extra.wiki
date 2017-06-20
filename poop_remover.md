@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](poop_remover/_edit) to edit the description for the [Lidar Cleaning System](http://robot-design.org/decks/3/cards/poop_remover.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](poop_remover/_edit) to edit the description for the [Lidar Cleaning System](http://robot-design.org/decks/3/cards/poop_remover.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](russian/_edit) to edit the description for the [A Russian Did It in the 1960s](http://robot-design.org/decks/3/cards/russian.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](russian/_edit) to edit the description for the [A Russian Did It in the 1960s](http://robot-design.org/decks/3/cards/russian.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

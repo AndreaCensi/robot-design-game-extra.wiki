@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](name_recognition/_edit) to edit the description for the [Name Recognition](http://robot-design.org/decks/3/cards/name_recognition.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](name_recognition/_edit) to edit the description for the [Name Recognition](http://robot-design.org/decks/3/cards/name_recognition.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

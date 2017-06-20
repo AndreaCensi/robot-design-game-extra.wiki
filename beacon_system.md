@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](beacon_system/_edit) to edit the description for the [Beacon System](http://robot-design.org/decks/3/cards/beacon_system.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](beacon_system/_edit) to edit the description for the [Beacon System](http://robot-design.org/decks/3/cards/beacon_system.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

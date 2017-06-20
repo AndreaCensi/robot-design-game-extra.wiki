@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](tracks/_edit) to edit the description for the [Tracks](http://robot-design.org/decks/3/cards/tracks.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](tracks/_edit) to edit the description for the [Tracks](http://robot-design.org/decks/3/cards/tracks.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

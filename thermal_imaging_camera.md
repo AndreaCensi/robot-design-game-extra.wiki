@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](thermal_imaging_camera/_edit) to edit the description for the [Thermal Imaging Camera](http://robot-design.org/decks/3/cards/thermal_imaging_camera.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](thermal_imaging_camera/_edit) to edit the description for the [Thermal Imaging Camera](http://robot-design.org/decks/3/cards/thermal_imaging_camera.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](babysit/_edit) to edit the description for the [Babysit](http://robot-design.org/decks/3/cards/babysit.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](babysit/_edit) to edit the description for the [Babysit](http://robot-design.org/decks/3/cards/babysit.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

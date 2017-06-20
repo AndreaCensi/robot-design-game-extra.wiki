@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](ice_rink/_edit) to edit the description for the [Ice Rink](http://robot-design.org/decks/3/cards/ice_rink.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](ice_rink/_edit) to edit the description for the [Ice Rink](http://robot-design.org/decks/3/cards/ice_rink.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

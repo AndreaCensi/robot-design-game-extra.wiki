@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](pressure_sensor_PX302/_edit) to edit the description for the [Pressure Sensor](http://robot-design.org/decks/3/cards/pressure_sensor_PX302.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](pressure_sensor_PX302/_edit) to edit the description for the [Pressure Sensor](http://robot-design.org/decks/3/cards/pressure_sensor_PX302.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

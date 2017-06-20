@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](angel/_edit) to edit the description for the [Angelic Appearance](http://robot-design.org/decks/3/cards/angel.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](angel/_edit) to edit the description for the [Angelic Appearance](http://robot-design.org/decks/3/cards/angel.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

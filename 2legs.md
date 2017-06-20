@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](2legs/_edit) to edit the description for the [Legs](http://robot-design.org/decks/3/cards/2legs.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](2legs/_edit) to edit the description for the [Legs](http://robot-design.org/decks/3/cards/2legs.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

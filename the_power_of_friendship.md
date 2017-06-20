@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](the_power_of_friendship/_edit) to edit the description for the [The Power of Friendship](http://robot-design.org/decks/3/cards/the_power_of_friendship.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](the_power_of_friendship/_edit) to edit the description for the [The Power of Friendship](http://robot-design.org/decks/3/cards/the_power_of_friendship.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

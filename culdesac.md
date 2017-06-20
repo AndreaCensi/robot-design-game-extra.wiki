@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](culdesac/_edit) to edit the description for the [Suburban Cul-de-sac](http://robot-design.org/decks/3/cards/culdesac.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](culdesac/_edit) to edit the description for the [Suburban Cul-de-sac](http://robot-design.org/decks/3/cards/culdesac.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

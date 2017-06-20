@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](acoustic_modem/_edit) to edit the description for the [Acoustic Modem](http://robot-design.org/decks/3/cards/acoustic_modem.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](acoustic_modem/_edit) to edit the description for the [Acoustic Modem](http://robot-design.org/decks/3/cards/acoustic_modem.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](dragon_runner/_edit) to edit the description for the [Dragon Runner](http://robot-design.org/decks/3/cards/dragon_runner.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](dragon_runner/_edit) to edit the description for the [Dragon Runner](http://robot-design.org/decks/3/cards/dragon_runner.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

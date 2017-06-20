@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](sojourner/_edit) to edit the description for the [Sojourner](http://robot-design.org/decks/3/cards/sojourner.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](sojourner/_edit) to edit the description for the [Sojourner](http://robot-design.org/decks/3/cards/sojourner.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

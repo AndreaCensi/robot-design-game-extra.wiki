@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](pizza_delivery/_edit) to edit the description for the [Pizza Delivery](http://robot-design.org/decks/3/cards/pizza_delivery.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](pizza_delivery/_edit) to edit the description for the [Pizza Delivery](http://robot-design.org/decks/3/cards/pizza_delivery.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

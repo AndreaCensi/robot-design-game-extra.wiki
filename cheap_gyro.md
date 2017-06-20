@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](cheap_gyro/_edit) to edit the description for the [Cheap IMU](http://robot-design.org/decks/3/cards/cheap_gyro.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](cheap_gyro/_edit) to edit the description for the [Cheap IMU](http://robot-design.org/decks/3/cards/cheap_gyro.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

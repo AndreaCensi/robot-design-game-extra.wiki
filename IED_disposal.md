@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](IED_disposal/_edit) to edit the description for the [Find and Disarm IED](http://robot-design.org/decks/3/cards/IED_disposal.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](IED_disposal/_edit) to edit the description for the [Find and Disarm IED](http://robot-design.org/decks/3/cards/IED_disposal.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

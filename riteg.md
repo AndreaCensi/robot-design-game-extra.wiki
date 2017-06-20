@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](riteg/_edit) to edit the description for the [RITEG](http://robot-design.org/decks/3/cards/riteg.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](riteg/_edit) to edit the description for the [RITEG](http://robot-design.org/decks/3/cards/riteg.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

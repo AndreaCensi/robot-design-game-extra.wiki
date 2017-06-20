@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](electrolocation/_edit) to edit the description for the [Electrolocation](http://robot-design.org/decks/3/cards/electrolocation.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](electrolocation/_edit) to edit the description for the [Electrolocation](http://robot-design.org/decks/3/cards/electrolocation.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](earth_gps_receiver/_edit) to edit the description for the [Earth GPS Receiver](http://robot-design.org/decks/3/cards/earth_gps_receiver.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](earth_gps_receiver/_edit) to edit the description for the [Earth GPS Receiver](http://robot-design.org/decks/3/cards/earth_gps_receiver.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

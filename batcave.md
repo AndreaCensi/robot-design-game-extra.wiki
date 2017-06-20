@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](batcave/_edit) to edit the description for the [The Bat Cave](http://robot-design.org/decks/3/cards/batcave.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](batcave/_edit) to edit the description for the [The Bat Cave](http://robot-design.org/decks/3/cards/batcave.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

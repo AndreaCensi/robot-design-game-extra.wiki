@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](everything16/_edit) to edit the description for the [Theory of Everything](http://robot-design.org/decks/3/cards/everything16.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](everything16/_edit) to edit the description for the [Theory of Everything](http://robot-design.org/decks/3/cards/everything16.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

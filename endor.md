@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](endor/_edit) to edit the description for the [The Forest Moon of Endor](http://robot-design.org/decks/3/cards/endor.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](endor/_edit) to edit the description for the [The Forest Moon of Endor](http://robot-design.org/decks/3/cards/endor.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

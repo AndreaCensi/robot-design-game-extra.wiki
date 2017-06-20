@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](labanotation_scorer/_edit) to edit the description for the [Labanotation Scorer](http://robot-design.org/decks/3/cards/labanotation_scorer.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](labanotation_scorer/_edit) to edit the description for the [Labanotation Scorer](http://robot-design.org/decks/3/cards/labanotation_scorer.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

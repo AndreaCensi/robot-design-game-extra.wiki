@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](hydrazine_thruster/_edit) to edit the description for the [Hydrazine Thruster](http://robot-design.org/decks/3/cards/hydrazine_thruster.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](hydrazine_thruster/_edit) to edit the description for the [Hydrazine Thruster](http://robot-design.org/decks/3/cards/hydrazine_thruster.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

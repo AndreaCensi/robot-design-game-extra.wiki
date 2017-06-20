@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](100milliwatts/_edit) to edit the description for the [100 Milliwatts](http://robot-design.org/decks/3/cards/100milliwatts.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](100milliwatts/_edit) to edit the description for the [100 Milliwatts](http://robot-design.org/decks/3/cards/100milliwatts.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](rover_wheels/_edit) to edit the description for the [Rover Wheels](http://robot-design.org/decks/3/cards/rover_wheels.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](rover_wheels/_edit) to edit the description for the [Rover Wheels](http://robot-design.org/decks/3/cards/rover_wheels.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

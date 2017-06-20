@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](dcmotor/_edit) to edit the description for the [DC Motor](http://robot-design.org/decks/3/cards/dcmotor.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](dcmotor/_edit) to edit the description for the [DC Motor](http://robot-design.org/decks/3/cards/dcmotor.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

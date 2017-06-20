@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](mind_control/_edit) to edit the description for the [Mind Control](http://robot-design.org/decks/3/cards/mind_control.html) card*. The web pages are regenerated periodically.
+**Instructions**: *[Click here](mind_control/_edit) to edit the description for the [Mind Control](http://robot-design.org/decks/3/cards/mind_control.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 
