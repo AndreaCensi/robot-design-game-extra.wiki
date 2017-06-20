@@ -1,5 +1,5 @@
 
-instructions: Edit here the description for the [Stata Center](http://robot-design.org/decks/3/cards/stata_center.html) card. 
+instructions: [Click here](stata_center/_edit) to edit the description for the [Stata Center](http://robot-design.org/decks/3/cards/stata_center.html) card. 
 Use regular Markdown. The paragraphs starting with `instructions:` will be discarded.
 
 

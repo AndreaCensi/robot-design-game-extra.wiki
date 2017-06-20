@@ -1,5 +1,5 @@
 
-instructions: Edit here the description for the [1 Watt](http://robot-design.org/decks/3/cards/1watt.html) card. 
+instructions: [Click here](1watt/_edit) to edit the description for the [1 Watt](http://robot-design.org/decks/3/cards/1watt.html) card. 
 Use regular Markdown. The paragraphs starting with `instructions:` will be discarded.
 
 

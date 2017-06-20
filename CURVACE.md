@@ -1,5 +1,5 @@
 
-instructions: Edit here the description for the [CURVACE](http://robot-design.org/decks/3/cards/CURVACE.html) card. 
+instructions: [Click here](CURVACE/_edit) to edit the description for the [CURVACE](http://robot-design.org/decks/3/cards/CURVACE.html) card. 
 Use regular Markdown. The paragraphs starting with `instructions:` will be discarded.
 
 

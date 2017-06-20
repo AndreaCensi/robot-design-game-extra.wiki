@@ -1,5 +1,5 @@
 
-instructions: Edit here the description for the [Echo Base, Hoth](http://robot-design.org/decks/3/cards/hoth.html) card. 
+instructions: [Click here](hoth/_edit) to edit the description for the [Echo Base, Hoth](http://robot-design.org/decks/3/cards/hoth.html) card. 
 Use regular Markdown. The paragraphs starting with `instructions:` will be discarded.
 
 
