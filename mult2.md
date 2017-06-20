@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](mult2/_edit) to edit the description for the [2$\times$ Multiplier](http://robot-design.org/decks/3/cards/mult2.html) card. The web pages are regenerated periodically.*
+**Instructions**: *[Click here](mult2/_edit) to edit the description for the [2&#215; Multiplier](http://robot-design.org/decks/3/cards/mult2.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

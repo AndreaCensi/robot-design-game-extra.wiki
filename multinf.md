@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](multinf/_edit) to edit the description for the [$\infty$ Multiplier](http://robot-design.org/decks/3/cards/multinf.html) card. The web pages are regenerated periodically.*
+**Instructions**: *[Click here](multinf/_edit) to edit the description for the [&#8734; Multiplier](http://robot-design.org/decks/3/cards/multinf.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 
