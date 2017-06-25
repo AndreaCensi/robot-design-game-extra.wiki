@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](mercury_thermometer/_edit) to edit the description for the [Mercury Thermometer](http://robot-design.org/decks/3/cards/mercury_thermometer.html) card. The web pages are regenerated periodically.*
+**Instructions**: *[Click here](mercury_thermometer/_edit) to edit the description for the [Thermometer](http://robot-design.org/decks/3/cards/mercury_thermometer.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

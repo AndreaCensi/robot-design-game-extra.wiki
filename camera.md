@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](camera/_edit) to edit the description for the [Camera](http://robot-design.org/decks/3/cards/camera.html) card. The web pages are regenerated periodically.*
+**Instructions**: *[Click here](camera/_edit) to edit the description for the [Consumer-grade Camera](http://robot-design.org/decks/3/cards/camera.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 
