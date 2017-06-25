@@ -1,7 +1,7 @@
 *First, [please read the instructions here](Home). Then, [click here](beatbox/_edit) to edit the description for the [Beat Box](http://robot-design.org/decks/3/cards/beatbox.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
 
-<a href="http://robot-design.org/decks/3/cards/beatbox.html"><img src="http://robot-design.org/decks/3/cards/beatbox-front_frame.jpg" width="250" alt='instructions'/>
-<img src="http://robot-design.org/decks/3/cards/beatbox-back_frame.jpg" width="250" alt='instructions'/></a>
+<a href="http://robot-design.org/decks/3/cards/beatbox.html"><img src="http://robot-design.org/decks/3/cards/beatbox-front_frame.jpg" width="280" alt='instructions'/>
+<img src="http://robot-design.org/decks/3/cards/beatbox-back_frame.jpg" width="280" alt='instructions'/></a>
 
 <p class='instructions'><em>Edit only the content below the line:</em></p>
 
