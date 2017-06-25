@@ -1,10 +1,10 @@
-[Click here](carrier_pigeon/_edit) to edit the description for the [Carrier Pigeon](http://robot-design.org/decks/3/cards/carrier_pigeon.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically. [See here](Home) for the instructions.
+*First, [please read the instructions here](Home). Then, [click here](carrier_pigeon/_edit) to edit the description for the [Carrier Pigeon](http://robot-design.org/decks/3/cards/carrier_pigeon.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
 
+<a href="DECK_BASE/cards/carrier_pigeon.html"><img src="DECK_BASE/cards/carrier_pigeon-front_frame.jpg" width="180" alt='instructions'/>
+<img src="DECK_BASE/cards/carrier_pigeon-back_frame.jpg" width="180" alt='instructions'/></a>
 
-<img src="http://robot-design.org/decks/3/cards/carrier_pigeon-front_frame.jpg" width="180" alt='instructions'/>
+<p class='instructions'><em>Edit only the content below the line:</em></p>
 
-<p class='instructions'><strong>Edit the content below:</strong></p>
-
-<hr class='instructions'/>
+<hr class='instructions'/> <!-- edit only the text below -->
 
 No content here yet.

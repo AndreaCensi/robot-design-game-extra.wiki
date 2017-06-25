@@ -1,10 +1,10 @@
-[Click here](1transistor/_edit) to edit the description for the [One Transistor](http://robot-design.org/decks/3/cards/1transistor.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically. [See here](Home) for the instructions.
+*First, [please read the instructions here](Home). Then, [click here](1transistor/_edit) to edit the description for the [One Transistor](http://robot-design.org/decks/3/cards/1transistor.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
 
+<a href="DECK_BASE/cards/1transistor.html"><img src="DECK_BASE/cards/1transistor-front_frame.jpg" width="180" alt='instructions'/>
+<img src="DECK_BASE/cards/1transistor-back_frame.jpg" width="180" alt='instructions'/></a>
 
-<img src="http://robot-design.org/decks/3/cards/1transistor-front_frame.jpg" width="180" alt='instructions'/>
+<p class='instructions'><em>Edit only the content below the line:</em></p>
 
-<p class='instructions'><strong>Edit the content below:</strong></p>
-
-<hr class='instructions'/>
+<hr class='instructions'/> <!-- edit only the text below -->
 
 No content here yet.

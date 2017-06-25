@@ -1,10 +1,10 @@
-[Click here](gimball/_edit) to edit the description for the [Gimball](http://robot-design.org/decks/3/cards/gimball.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically. [See here](Home) for the instructions.
+*First, [please read the instructions here](Home). Then, [click here](gimball/_edit) to edit the description for the [Gimball](http://robot-design.org/decks/3/cards/gimball.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
 
+<a href="DECK_BASE/cards/gimball.html"><img src="DECK_BASE/cards/gimball-front_frame.jpg" width="180" alt='instructions'/>
+<img src="DECK_BASE/cards/gimball-back_frame.jpg" width="180" alt='instructions'/></a>
 
-<img src="http://robot-design.org/decks/3/cards/gimball-front_frame.jpg" width="180" alt='instructions'/>
+<p class='instructions'><em>Edit only the content below the line:</em></p>
 
-<p class='instructions'><strong>Edit the content below:</strong></p>
-
-<hr class='instructions'/>
+<hr class='instructions'/> <!-- edit only the text below -->
 
 https://www.youtube.com/watch?v=dcVEJvnk8vI

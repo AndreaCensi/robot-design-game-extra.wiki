@@ -1,10 +1,10 @@
-[Click here](astrix_1090/_edit) to edit the description for the [Military-grade Gyroscope](http://robot-design.org/decks/3/cards/astrix_1090.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically. [See here](Home) for the instructions.
+*First, [please read the instructions here](Home). Then, [click here](astrix_1090/_edit) to edit the description for the [Military-grade Gyroscope](http://robot-design.org/decks/3/cards/astrix_1090.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
 
+<a href="DECK_BASE/cards/astrix_1090.html"><img src="DECK_BASE/cards/astrix_1090-front_frame.jpg" width="180" alt='instructions'/>
+<img src="DECK_BASE/cards/astrix_1090-back_frame.jpg" width="180" alt='instructions'/></a>
 
-<img src="http://robot-design.org/decks/3/cards/astrix_1090-front_frame.jpg" width="180" alt='instructions'/>
+<p class='instructions'><em>Edit only the content below the line:</em></p>
 
-<p class='instructions'><strong>Edit the content below:</strong></p>
-
-<hr class='instructions'/>
+<hr class='instructions'/> <!-- edit only the text below -->
 
 No content here yet.
