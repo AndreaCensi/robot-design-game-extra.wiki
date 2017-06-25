@@ -1,6 +1,6 @@
 <!-- ********** don't edit this, edit below ******** --><p><em>First, <a href="Home">please read the instructions here</a>. Then, <a href="bates_motel/_edit">click here</a> to edit the description for the <a href="http://robot-design.org/decks/3/cards/bates_motel.html">The Bates Motel</a> card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.</em></p>
 
-<h2 class='instructions'><a href="http://robot-design.org/decks/3/cards/bates_motel.html">The Bates Motel</a></h2>
+<h2 class='instructions'>Supplementary information for <a href="http://robot-design.org/decks/3/cards/bates_motel.html">The Bates Motel</a></h2>
 
 <a href="http://robot-design.org/decks/3/cards/bates_motel.html"><img src="http://robot-design.org/decks/3/cards/bates_motel-front_frame.jpg" width="280" alt='instructions'/>
 <img src="http://robot-design.org/decks/3/cards/bates_motel-back_frame.jpg" width="280" alt='instructions'/></a>
