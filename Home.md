@@ -1,5 +1,64 @@
 
+
+(Do not edit this auto-generated file.)
+
+# The Robot Design Game supplemental materials wiki
+
+This wiki contains the extra materials that appears on the
+webpage for each card in the Robot Design Game.
+
+## Concept
+
+Each card has a QR code in the back.
+For example:
+
+<img src="http://robot-design.org/decks/3/cards/gelsight-front_frame.jpg" width="12em"/>
+<img src="http://robot-design.org/decks/3/cards/gelsight-back_frame.jpg" width="12em"/>
+
+The QR code links to [this page][gelsight].
+
+The page contains extra information (datasheets, videos, etc.).
+That extra information is contained in this wiki, so that
+it can be collaboratively edited.
+
+For the card above, the extra information is [in this wiki page](gelsight).
+
+[gelsight]: http://robot-design.org/decks/3/cards/gelsight.html
+
+## How to edit the extra information
+
+This is how it works:
+
+1. First, log in into your Github account.
+2. Find the card that you want to edit in the list below.
+3. Read the formatting instructions below.
+4. Edit the page, and commit. It will ask you to create a "pull request".
+
+If you plan to edit many cards, then ask us to be a contributor,
+so that you don't have to do pull requests.
+
+Next, what happens is that:
+
+1. We receive your pull request.
+2. We might edit the information for consistency with the other entries.
+3. We regenerate the online pages using our scripts.
+
+## Formatting
+
+
+
+## Cloning and editing the wiki locally
+
+For advanced users, you can also clone the wiki locally, by using:
+
+    git clone git@github.com:AndreaCensi/robot-design-game-extra.wiki.git
+
+Then you can edit / commit / push (or pull request) your changes, or send a patch.
+
+
 # List of cards
+
+This is the auto-generated list of cards.
 
 The links in bold are the cards that already have some content
 in the wiki.
