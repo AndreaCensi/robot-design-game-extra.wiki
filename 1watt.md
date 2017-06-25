@@ -1,7 +1,7 @@
 *First, [please read the instructions here](Home). Then, [click here](1watt/_edit) to edit the description for the [1 Watt](http://robot-design.org/decks/3/cards/1watt.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
 
-<a href="DECK_BASE/cards/1watt.html"><img src="DECK_BASE/cards/1watt-front_frame.jpg" width="180" alt='instructions'/>
-<img src="DECK_BASE/cards/1watt-back_frame.jpg" width="180" alt='instructions'/></a>
+<a href="http://robot-design.org/decks/3/cards/1watt.html"><img src="http://robot-design.org/decks/3/cards/1watt-front_frame.jpg" width="180" alt='instructions'/>
+<img src="http://robot-design.org/decks/3/cards/1watt-back_frame.jpg" width="180" alt='instructions'/></a>
 
 <p class='instructions'><em>Edit only the content below the line:</em></p>
 

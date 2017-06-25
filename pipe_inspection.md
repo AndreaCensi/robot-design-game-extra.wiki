@@ -1,7 +1,7 @@
 *First, [please read the instructions here](Home). Then, [click here](pipe_inspection/_edit) to edit the description for the [Pipe Inspection](http://robot-design.org/decks/3/cards/pipe_inspection.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
 
-<a href="DECK_BASE/cards/pipe_inspection.html"><img src="DECK_BASE/cards/pipe_inspection-front_frame.jpg" width="180" alt='instructions'/>
-<img src="DECK_BASE/cards/pipe_inspection-back_frame.jpg" width="180" alt='instructions'/></a>
+<a href="http://robot-design.org/decks/3/cards/pipe_inspection.html"><img src="http://robot-design.org/decks/3/cards/pipe_inspection-front_frame.jpg" width="180" alt='instructions'/>
+<img src="http://robot-design.org/decks/3/cards/pipe_inspection-back_frame.jpg" width="180" alt='instructions'/></a>
 
 <p class='instructions'><em>Edit only the content below the line:</em></p>
 
