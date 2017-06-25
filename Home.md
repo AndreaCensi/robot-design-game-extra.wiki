@@ -1,8 +1,8 @@
 
 
-(Do not edit this auto-generated file.)
+(**Please, do not edit this auto-generated file.**)
 
-# The Robot Design Game supplemental materials wiki
+# The Robot Design Game Wiki
 
 This wiki contains the extra materials that appears on the
 webpage for each card in the Robot Design Game.
@@ -10,16 +10,18 @@ webpage for each card in the Robot Design Game.
 ## Concept
 
 Each card has a QR code in the back.
-For example:
+For example, consider the card:
 
-<img src="http://robot-design.org/decks/3/cards/gelsight-front_frame.jpg" width="12em"/>
-<img src="http://robot-design.org/decks/3/cards/gelsight-back_frame.jpg" width="12em"/>
+<img src="http://robot-design.org/decks/3/cards/gelsight-front_frame.jpg" width="100"/>
+<img src="http://robot-design.org/decks/3/cards/gelsight-back_frame.jpg" width="100"/>
 
 The QR code links to [this page][gelsight].
 
-The page contains extra information (datasheets, videos, etc.).
+A card's page contains extra educational materials, such
+as videos, datasheets, bibliography references, etc.
+
 That extra information is contained in this wiki, so that
-it can be collaboratively edited.
+it can be edited collaboratively.
 
 For the card above, the extra information is [in this wiki page](gelsight).
 
