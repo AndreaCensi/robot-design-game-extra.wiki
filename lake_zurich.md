@@ -1,7 +1,7 @@
 *First, [please read the instructions here](Home). Then, [click here](lake_zurich/_edit) to edit the description for the [Z&uuml;richsee (Lake Z&uuml;rich)](http://robot-design.org/decks/3/cards/lake_zurich.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
 
-<a href="http://robot-design.org/decks/3/cards/lake_zurich.html"><img src="http://robot-design.org/decks/3/cards/lake_zurich-front_frame.jpg" width="180" alt='instructions'/>
-<img src="http://robot-design.org/decks/3/cards/lake_zurich-back_frame.jpg" width="180" alt='instructions'/></a>
+<a href="http://robot-design.org/decks/3/cards/lake_zurich.html"><img src="http://robot-design.org/decks/3/cards/lake_zurich-front_frame.jpg" width="250" alt='instructions'/>
+<img src="http://robot-design.org/decks/3/cards/lake_zurich-back_frame.jpg" width="250" alt='instructions'/></a>
 
 <p class='instructions'><em>Edit only the content below the line:</em></p>
 

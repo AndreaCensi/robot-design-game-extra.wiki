@@ -1,7 +1,7 @@
 *First, [please read the instructions here](Home). Then, [click here](fundamental_theorem/_edit) to edit the description for the [Fundamental Theorem](http://robot-design.org/decks/3/cards/fundamental_theorem.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
 
-<a href="http://robot-design.org/decks/3/cards/fundamental_theorem.html"><img src="http://robot-design.org/decks/3/cards/fundamental_theorem-front_frame.jpg" width="180" alt='instructions'/>
-<img src="http://robot-design.org/decks/3/cards/fundamental_theorem-back_frame.jpg" width="180" alt='instructions'/></a>
+<a href="http://robot-design.org/decks/3/cards/fundamental_theorem.html"><img src="http://robot-design.org/decks/3/cards/fundamental_theorem-front_frame.jpg" width="250" alt='instructions'/>
+<img src="http://robot-design.org/decks/3/cards/fundamental_theorem-back_frame.jpg" width="250" alt='instructions'/></a>
 
 <p class='instructions'><em>Edit only the content below the line:</em></p>
 

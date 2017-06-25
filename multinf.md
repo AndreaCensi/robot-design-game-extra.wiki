@@ -1,7 +1,7 @@
 *First, [please read the instructions here](Home). Then, [click here](multinf/_edit) to edit the description for the [&#8734; Multiplier](http://robot-design.org/decks/3/cards/multinf.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
 
-<a href="http://robot-design.org/decks/3/cards/multinf.html"><img src="http://robot-design.org/decks/3/cards/multinf-front_frame.jpg" width="180" alt='instructions'/>
-<img src="http://robot-design.org/decks/3/cards/multinf-back_frame.jpg" width="180" alt='instructions'/></a>
+<a href="http://robot-design.org/decks/3/cards/multinf.html"><img src="http://robot-design.org/decks/3/cards/multinf-front_frame.jpg" width="250" alt='instructions'/>
+<img src="http://robot-design.org/decks/3/cards/multinf-back_frame.jpg" width="250" alt='instructions'/></a>
 
 <p class='instructions'><em>Edit only the content below the line:</em></p>
 
