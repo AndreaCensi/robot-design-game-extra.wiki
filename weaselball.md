@@ -1,4 +1,6 @@
-*First, [please read the instructions here](Home). Then, [click here](weaselball/_edit) to edit the description for the [Weasel Ball](http://robot-design.org/decks/3/cards/weaselball.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+<!-- ********** don't edit this, edit below ******** -->*First, [please read the instructions here](Home). Then, [click here](weaselball/_edit) to edit the description for the [Weasel Ball](http://robot-design.org/decks/3/cards/weaselball.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+
+<h2 class='instructions'><a href="http://robot-design.org/decks/3/cards/weaselball.html">Weasel Ball</a></h2>
 
 <a href="http://robot-design.org/decks/3/cards/weaselball.html"><img src="http://robot-design.org/decks/3/cards/weaselball-front_frame.jpg" width="280" alt='instructions'/>
 <img src="http://robot-design.org/decks/3/cards/weaselball-back_frame.jpg" width="280" alt='instructions'/></a>

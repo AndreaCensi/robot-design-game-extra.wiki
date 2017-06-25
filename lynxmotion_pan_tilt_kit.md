@@ -1,4 +1,6 @@
-*First, [please read the instructions here](Home). Then, [click here](lynxmotion_pan_tilt_kit/_edit) to edit the description for the [Cheap Pan-Tilt Kit](http://robot-design.org/decks/3/cards/lynxmotion_pan_tilt_kit.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+<!-- ********** don't edit this, edit below ******** -->*First, [please read the instructions here](Home). Then, [click here](lynxmotion_pan_tilt_kit/_edit) to edit the description for the [Cheap Pan-Tilt Kit](http://robot-design.org/decks/3/cards/lynxmotion_pan_tilt_kit.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+
+<h2 class='instructions'><a href="http://robot-design.org/decks/3/cards/lynxmotion_pan_tilt_kit.html">Cheap Pan-Tilt Kit</a></h2>
 
 <a href="http://robot-design.org/decks/3/cards/lynxmotion_pan_tilt_kit.html"><img src="http://robot-design.org/decks/3/cards/lynxmotion_pan_tilt_kit-front_frame.jpg" width="280" alt='instructions'/>
 <img src="http://robot-design.org/decks/3/cards/lynxmotion_pan_tilt_kit-back_frame.jpg" width="280" alt='instructions'/></a>

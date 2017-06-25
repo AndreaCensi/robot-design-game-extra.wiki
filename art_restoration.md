@@ -1,4 +1,6 @@
-*First, [please read the instructions here](Home). Then, [click here](art_restoration/_edit) to edit the description for the [Art Restoration](http://robot-design.org/decks/3/cards/art_restoration.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+<!-- ********** don't edit this, edit below ******** -->*First, [please read the instructions here](Home). Then, [click here](art_restoration/_edit) to edit the description for the [Art Restoration](http://robot-design.org/decks/3/cards/art_restoration.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+
+<h2 class='instructions'><a href="http://robot-design.org/decks/3/cards/art_restoration.html">Art Restoration</a></h2>
 
 <a href="http://robot-design.org/decks/3/cards/art_restoration.html"><img src="http://robot-design.org/decks/3/cards/art_restoration-front_frame.jpg" width="280" alt='instructions'/>
 <img src="http://robot-design.org/decks/3/cards/art_restoration-back_frame.jpg" width="280" alt='instructions'/></a>

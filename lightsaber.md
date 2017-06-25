@@ -1,4 +1,6 @@
-*First, [please read the instructions here](Home). Then, [click here](lightsaber/_edit) to edit the description for the [Lightsaber](http://robot-design.org/decks/3/cards/lightsaber.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+<!-- ********** don't edit this, edit below ******** -->*First, [please read the instructions here](Home). Then, [click here](lightsaber/_edit) to edit the description for the [Lightsaber](http://robot-design.org/decks/3/cards/lightsaber.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+
+<h2 class='instructions'><a href="http://robot-design.org/decks/3/cards/lightsaber.html">Lightsaber</a></h2>
 
 <a href="http://robot-design.org/decks/3/cards/lightsaber.html"><img src="http://robot-design.org/decks/3/cards/lightsaber-front_frame.jpg" width="280" alt='instructions'/>
 <img src="http://robot-design.org/decks/3/cards/lightsaber-back_frame.jpg" width="280" alt='instructions'/></a>

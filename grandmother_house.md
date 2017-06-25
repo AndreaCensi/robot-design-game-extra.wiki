@@ -1,4 +1,6 @@
-*First, [please read the instructions here](Home). Then, [click here](grandmother_house/_edit) to edit the description for the [Grandmother's House](http://robot-design.org/decks/3/cards/grandmother_house.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+<!-- ********** don't edit this, edit below ******** -->*First, [please read the instructions here](Home). Then, [click here](grandmother_house/_edit) to edit the description for the [Grandmother's House](http://robot-design.org/decks/3/cards/grandmother_house.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+
+<h2 class='instructions'><a href="http://robot-design.org/decks/3/cards/grandmother_house.html">Grandmother's House</a></h2>
 
 <a href="http://robot-design.org/decks/3/cards/grandmother_house.html"><img src="http://robot-design.org/decks/3/cards/grandmother_house-front_frame.jpg" width="280" alt='instructions'/>
 <img src="http://robot-design.org/decks/3/cards/grandmother_house-back_frame.jpg" width="280" alt='instructions'/></a>

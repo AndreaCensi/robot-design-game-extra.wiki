@@ -1,4 +1,6 @@
-*First, [please read the instructions here](Home). Then, [click here](labanotation_scorer/_edit) to edit the description for the [Labanotation Scorer](http://robot-design.org/decks/3/cards/labanotation_scorer.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+<!-- ********** don't edit this, edit below ******** -->*First, [please read the instructions here](Home). Then, [click here](labanotation_scorer/_edit) to edit the description for the [Labanotation Scorer](http://robot-design.org/decks/3/cards/labanotation_scorer.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+
+<h2 class='instructions'><a href="http://robot-design.org/decks/3/cards/labanotation_scorer.html">Labanotation Scorer</a></h2>
 
 <a href="http://robot-design.org/decks/3/cards/labanotation_scorer.html"><img src="http://robot-design.org/decks/3/cards/labanotation_scorer-front_frame.jpg" width="280" alt='instructions'/>
 <img src="http://robot-design.org/decks/3/cards/labanotation_scorer-back_frame.jpg" width="280" alt='instructions'/></a>

@@ -1,4 +1,6 @@
-*First, [please read the instructions here](Home). Then, [click here](ACMR5_snake/_edit) to edit the description for the [ACM-R5 Amphibious Snake](http://robot-design.org/decks/3/cards/ACMR5_snake.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+<!-- ********** don't edit this, edit below ******** -->*First, [please read the instructions here](Home). Then, [click here](ACMR5_snake/_edit) to edit the description for the [ACM-R5 Amphibious Snake](http://robot-design.org/decks/3/cards/ACMR5_snake.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+
+<h2 class='instructions'><a href="http://robot-design.org/decks/3/cards/ACMR5_snake.html">ACM-R5 Amphibious Snake</a></h2>
 
 <a href="http://robot-design.org/decks/3/cards/ACMR5_snake.html"><img src="http://robot-design.org/decks/3/cards/ACMR5_snake-front_frame.jpg" width="280" alt='instructions'/>
 <img src="http://robot-design.org/decks/3/cards/ACMR5_snake-back_frame.jpg" width="280" alt='instructions'/></a>

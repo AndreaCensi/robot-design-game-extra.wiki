@@ -1,4 +1,6 @@
-*First, [please read the instructions here](Home). Then, [click here](culdesac/_edit) to edit the description for the [Suburban Cul-de-sac](http://robot-design.org/decks/3/cards/culdesac.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+<!-- ********** don't edit this, edit below ******** -->*First, [please read the instructions here](Home). Then, [click here](culdesac/_edit) to edit the description for the [Suburban Cul-de-sac](http://robot-design.org/decks/3/cards/culdesac.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+
+<h2 class='instructions'><a href="http://robot-design.org/decks/3/cards/culdesac.html">Suburban Cul-de-sac</a></h2>
 
 <a href="http://robot-design.org/decks/3/cards/culdesac.html"><img src="http://robot-design.org/decks/3/cards/culdesac-front_frame.jpg" width="280" alt='instructions'/>
 <img src="http://robot-design.org/decks/3/cards/culdesac-back_frame.jpg" width="280" alt='instructions'/></a>

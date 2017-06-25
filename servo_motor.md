@@ -1,4 +1,6 @@
-*First, [please read the instructions here](Home). Then, [click here](servo_motor/_edit) to edit the description for the [Servo Motor](http://robot-design.org/decks/3/cards/servo_motor.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+<!-- ********** don't edit this, edit below ******** -->*First, [please read the instructions here](Home). Then, [click here](servo_motor/_edit) to edit the description for the [Servo Motor](http://robot-design.org/decks/3/cards/servo_motor.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+
+<h2 class='instructions'><a href="http://robot-design.org/decks/3/cards/servo_motor.html">Servo Motor</a></h2>
 
 <a href="http://robot-design.org/decks/3/cards/servo_motor.html"><img src="http://robot-design.org/decks/3/cards/servo_motor-front_frame.jpg" width="280" alt='instructions'/>
 <img src="http://robot-design.org/decks/3/cards/servo_motor-back_frame.jpg" width="280" alt='instructions'/></a>

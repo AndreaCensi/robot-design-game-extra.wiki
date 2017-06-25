@@ -1,4 +1,6 @@
-*First, [please read the instructions here](Home). Then, [click here](dvs/_edit) to edit the description for the [Dynamic Vision Sensor](http://robot-design.org/decks/3/cards/dvs.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+<!-- ********** don't edit this, edit below ******** -->*First, [please read the instructions here](Home). Then, [click here](dvs/_edit) to edit the description for the [Dynamic Vision Sensor](http://robot-design.org/decks/3/cards/dvs.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+
+<h2 class='instructions'><a href="http://robot-design.org/decks/3/cards/dvs.html">Dynamic Vision Sensor</a></h2>
 
 <a href="http://robot-design.org/decks/3/cards/dvs.html"><img src="http://robot-design.org/decks/3/cards/dvs-front_frame.jpg" width="280" alt='instructions'/>
 <img src="http://robot-design.org/decks/3/cards/dvs-back_frame.jpg" width="280" alt='instructions'/></a>

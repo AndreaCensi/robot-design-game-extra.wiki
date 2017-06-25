@@ -1,4 +1,6 @@
-*First, [please read the instructions here](Home). Then, [click here](kiva/_edit) to edit the description for the [Kiva Robot](http://robot-design.org/decks/3/cards/kiva.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+<!-- ********** don't edit this, edit below ******** -->*First, [please read the instructions here](Home). Then, [click here](kiva/_edit) to edit the description for the [Kiva Robot](http://robot-design.org/decks/3/cards/kiva.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+
+<h2 class='instructions'><a href="http://robot-design.org/decks/3/cards/kiva.html">Kiva Robot</a></h2>
 
 <a href="http://robot-design.org/decks/3/cards/kiva.html"><img src="http://robot-design.org/decks/3/cards/kiva-front_frame.jpg" width="280" alt='instructions'/>
 <img src="http://robot-design.org/decks/3/cards/kiva-back_frame.jpg" width="280" alt='instructions'/></a>
