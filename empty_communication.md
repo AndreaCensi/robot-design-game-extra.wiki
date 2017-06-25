@@ -7,4 +7,19 @@
 
 <hr class='instructions'/> <!-- edit only the text below -->
 
-No content here yet.
+This empty template can be used to create your own card.
+
+During the game, this is triggered by the use of the "I Have an Idea!" card.
+
+Of course, you can also do this before the game, to customize
+your experience.
+
+If you create new cards that we think others would like,
+please tell us, so that we can include it in the next versions
+of the game.
+
+Use the comments box below, or, better yet,
+by using the forms and PowerPoint template
+that you can find [at this page][contribute].
+
+[contribute]: http://robot-design.org/contribute/
