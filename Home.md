@@ -206,7 +206,7 @@ Cards without a description: [Spot Mini](spot_mini); [Atlas](atlas); [PR2](pr2);
 
 Cards with a description: [**Blank instant card**](empty_instant)
 
-Cards without a description: [I Have an Idea!](do_research); [I Have an Idea!](do_research); [Fundamental Theorem](fundamental_theorem); [Theory of Everything](everything16); [The Power of Friendship](the_power_of_friendship); [Competitive Collaboration](competitive_collaborations); [A Russian Did It in the 1960s](russian); [The Goal Posts Have Moved](goal_posts)
+Cards without a description: [I Have an Idea!](do_research); [Fundamental Theorem](fundamental_theorem); [Theory of Everything](everything16); [The Power of Friendship](the_power_of_friendship); [Competitive Collaboration](competitive_collaborations); [A Russian Did It in the 1960s](russian); [The Goal Posts Have Moved](goal_posts)
 
 
 ## Rewards
@@ -215,7 +215,7 @@ Cards without a description: [I Have an Idea!](do_research); [I Have an Idea!](d
 
 No cards have a description.
 
-Cards without a description: [Bitterness](bitterness); [Bitterness](bitterness); [Bitterness](bitterness); [Bitterness](bitterness); [Name Recognition](name_recognition); [Name Recognition](name_recognition); [Name Recognition](name_recognition); [Name Recognition](name_recognition); [Name Recognition](name_recognition); [Name Recognition](name_recognition)
+Cards without a description: [Bitterness](bitterness); [Name Recognition](name_recognition)
 
 
 ## 
