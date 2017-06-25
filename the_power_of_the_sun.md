@@ -1,9 +1,5 @@
-**Instructions**: *[Click here](the_power_of_the_sun/_edit) to edit the description for the [The Power of the Sun](http://robot-design.org/decks/3/cards/the_power_of_the_sun.html) card. The web pages are regenerated periodically.*
+**Instructions**: [Click here](the_power_of_the_sun/_edit) to edit the description for the [The Power of the Sun](http://robot-design.org/decks/3/cards/the_power_of_the_sun.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.
 
-**Instructions**: *The lines containing the word "instructions" will be discarded*.
-
-**Instructions** on the syntax:  *Use regular [Markdown syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)*. 
-
-**Instructions** for embedding videos: *Add a Youtube URL on a line by itself to embed a video*.
+**Instructions**: Use regular [Markdown syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).  The lines containing the word "instructions" will be discarded. Add a Youtube URL on a line by itself to embed a video.
 
 No content here yet.
