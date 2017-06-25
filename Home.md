@@ -12,8 +12,8 @@ webpage for each card in the Robot Design Game.
 Each card has a QR code in the back.
 For example, consider the card:
 
-<img src="http://robot-design.org/decks/3/cards/gelsight-front_frame.jpg" width="100"/>
-<img src="http://robot-design.org/decks/3/cards/gelsight-back_frame.jpg" width="100"/>
+<img src="http://robot-design.org/decks/3/cards/gelsight-front_frame.jpg" width="180"/>
+<a href="http://robot-design.org/decks/3/cards/gelsight-back_frame.jpg"><img src="http://robot-design.org/decks/3/cards/gelsight-back_frame.jpg" width="180"/></a>
 
 The QR code links to [this page][gelsight].
 
@@ -46,6 +46,23 @@ Next, what happens is that:
 3. We regenerate the online pages using our scripts.
 
 ## Formatting
+
+Please use regular [Markdown syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+
+The lines containing the word "instructions" will be discarded.
+
+### Embedding videos
+
+Add a Youtube URL on a line by itself to embed a video. (This will work
+only after postprocessing; it will not show up in the Wiki)
+
+The URL should be in the form:
+
+    https://www.youtube.com/watch?v=<VIDEO-ID>
+
+For example:
+
+    https://www.youtube.com/watch?v=QDvXHNtYbBA
 
 
 
