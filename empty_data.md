@@ -9,7 +9,7 @@
 
 This empty template can be used to create your own card.
 
-During the game, this is triggered by the use of the "I Have an Idea!" card.
+During the game, this is triggered by the use of the ["I Have an Idea!" card](do_research).
 
 Of course, you can also do this before the game, to customize
 your experience.
