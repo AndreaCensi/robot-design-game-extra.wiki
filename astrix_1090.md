@@ -1,4 +1,4 @@
-<!-- ********** don't edit this, edit below ******** -->*First, [please read the instructions here](Home). Then, [click here](astrix_1090/_edit) to edit the description for the [Military-grade Gyroscope](http://robot-design.org/decks/3/cards/astrix_1090.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+<!-- ********** don't edit this, edit below ******** --><p><em>First, <a href="Home">please read the instructions here</a>. Then, <a href="astrix_1090/_edit">click here</a> to edit the description for the <a href="http://robot-design.org/decks/3/cards/astrix_1090.html">Military-grade Gyroscope</a> card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.</em></p>
 
 <h2 class='instructions'><a href="http://robot-design.org/decks/3/cards/astrix_1090.html">Military-grade Gyroscope</a></h2>
 

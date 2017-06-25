@@ -1,4 +1,4 @@
-<!-- ********** don't edit this, edit below ******** -->*First, [please read the instructions here](Home). Then, [click here](linear_odometer/_edit) to edit the description for the [Wheel Odometer](http://robot-design.org/decks/3/cards/linear_odometer.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+<!-- ********** don't edit this, edit below ******** --><p><em>First, <a href="Home">please read the instructions here</a>. Then, <a href="linear_odometer/_edit">click here</a> to edit the description for the <a href="http://robot-design.org/decks/3/cards/linear_odometer.html">Wheel Odometer</a> card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.</em></p>
 
 <h2 class='instructions'><a href="http://robot-design.org/decks/3/cards/linear_odometer.html">Wheel Odometer</a></h2>
 

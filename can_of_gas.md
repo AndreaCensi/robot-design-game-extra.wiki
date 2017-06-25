@@ -1,4 +1,4 @@
-<!-- ********** don't edit this, edit below ******** -->*First, [please read the instructions here](Home). Then, [click here](can_of_gas/_edit) to edit the description for the [A Can of Gasoline](http://robot-design.org/decks/3/cards/can_of_gas.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+<!-- ********** don't edit this, edit below ******** --><p><em>First, <a href="Home">please read the instructions here</a>. Then, <a href="can_of_gas/_edit">click here</a> to edit the description for the <a href="http://robot-design.org/decks/3/cards/can_of_gas.html">A Can of Gasoline</a> card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.</em></p>
 
 <h2 class='instructions'><a href="http://robot-design.org/decks/3/cards/can_of_gas.html">A Can of Gasoline</a></h2>
 
