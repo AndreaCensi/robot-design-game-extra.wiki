@@ -78,7 +78,7 @@ Then you can edit / commit / push (or pull request) your changes, or send a patc
 
 This wiki does not allow you to edit the text appearing on the card itself,
 or to add new cards. To do those things, please [follow the instructions
-on the main site][contribut].
+on the main site][contribute].
 
 [contribute]: http://robot-design.org/contribute
 
