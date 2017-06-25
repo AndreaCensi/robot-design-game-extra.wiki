@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](action_drive/_edit) to edit the description for the [Action Drive](http://robot-design.org/decks/3/cards/action_drive.html) card. The web pages are regenerated periodically.*
+**Instructions**: *[Click here](action_drive/_edit) to edit the description for the [Effort - Action Drive](http://robot-design.org/decks/3/cards/action_drive.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 

@@ -1,4 +1,4 @@
-**Instructions**: *[Click here](grandmother_house/_edit) to edit the description for the [Grandmother House](http://robot-design.org/decks/3/cards/grandmother_house.html) card. The web pages are regenerated periodically.*
+**Instructions**: *[Click here](grandmother_house/_edit) to edit the description for the [Grandmother's House](http://robot-design.org/decks/3/cards/grandmother_house.html) card. The web pages are regenerated periodically.*
 
 **Instructions**: *The lines containing the word "instructions" will be discarded*.
 
