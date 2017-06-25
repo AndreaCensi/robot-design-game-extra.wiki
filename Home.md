@@ -7,21 +7,22 @@
 This wiki contains the extra materials that appears on the
 webpage for each card in the Robot Design Game.
 
-## Concept
 
-Each card has a QR code in the back.
+**Concept:** Each card has a QR code in the back.
 For example, consider the card:
 
 <img src="http://robot-design.org/decks/3/cards/gelsight-front_frame.jpg" width="180"/>
 <a href="http://robot-design.org/decks/3/cards/gelsight-back_frame.jpg"><img src="http://robot-design.org/decks/3/cards/gelsight-back_frame.jpg" width="180"/></a>
 
-The QR code links to [this page][gelsight].
+The QR code links to [a page containing extra information about the card][gelsight].
 
-A card's page contains extra educational materials, such
-as videos, datasheets, bibliography references, etc.
+The extra information can be all kinds of educational materials, such as:
 
-That extra information is contained in this wiki, so that
-it can be edited collaboratively.
+- videos
+- datasheets
+- link to papers and bibliography references
+
+That extra information is contained in this wiki, so that it can be edited collaboratively.
 
 For the card above, the extra information is [in this wiki page](gelsight).
 
@@ -65,8 +66,7 @@ For example:
     https://www.youtube.com/watch?v=QDvXHNtYbBA
 
 
-
-## Cloning and editing the wiki locally
+## Tip: cloning and editing the wiki locally
 
 For advanced users, you can also clone the wiki locally, by using:
 
@@ -74,6 +74,13 @@ For advanced users, you can also clone the wiki locally, by using:
 
 Then you can edit / commit / push (or pull request) your changes, or send a patch.
 
+## Contributing new cards
+
+This wiki does not allow you to edit the text appearing on the card itself,
+or to add new cards. To do those things, please [follow the instructions
+on the main site][contribut].
+
+[contribute]: http://robot-design.org/contribute/
 
 # List of cards
 
