@@ -1,4 +1,4 @@
-*First, [please read the instructions here](Home). Then, [click here](empty_platform/_edit) to edit the description for the [](http://robot-design.org/decks/3/cards/empty_platform.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
+*First, [please read the instructions here](Home). Then, [click here](empty_platform/_edit) to edit the description for the [Blank platform card](http://robot-design.org/decks/3/cards/empty_platform.html) card. You have to be logged in with your Github account. The changes will not appear immediately: the web pages are regenerated periodically.*
 
 <a href="http://robot-design.org/decks/3/cards/empty_platform.html"><img src="http://robot-design.org/decks/3/cards/empty_platform-front_frame.jpg" width="280" alt='instructions'/>
 <img src="http://robot-design.org/decks/3/cards/empty_platform-back_frame.jpg" width="280" alt='instructions'/></a>
