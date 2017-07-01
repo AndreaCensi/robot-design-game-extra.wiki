@@ -7,7 +7,7 @@
 # The Robot Design Game Wiki
 
 This wiki contains the extra materials that appears on the
-webpage for each card in the Robot Design Game.
+webpage for each card in the [Robot Design Game](http://robot-design.org/).
 
 
 **Concept:** Each card has a QR code in the back.
