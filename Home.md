@@ -79,8 +79,7 @@ on the main site][contribute].
 
 # List of cards
 
-
 These are the decks that were produced so far
 that have information in this wiki:
 
-- [July 2017](Home-3)
+- [July 2017](deck-3)
