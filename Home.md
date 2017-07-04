@@ -77,7 +77,7 @@ on the main site][contribute].
 
 [contribute]: http://robot-design.org/contribute
 
-# List of cards
+# Decks
 
 These are the decks that were produced so far
 that have information in this wiki:
