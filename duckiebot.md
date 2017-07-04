@@ -9,11 +9,13 @@
 
 <hr class='instructions'/> <!-- edit only the text below -->
 
-https://www.youtube.com/watch?v=-TwocCeJUe8
-
 See the [Duckietown project website](http://duckietown.org/) for more information about the Duckietown project.
 
-Here are a couple of references about the Duckiebot:
+Here's a video about the Duckiebot:
+
+https://www.youtube.com/watch?v=-TwocCeJUe8
+
+Here is a paper about the Duckiebot:
 
 <span class="author"><a href="http://people.csail.mit.edu/lpaull/">Liam Paull</a>, <a href="https://eapsweb.mit.edu/people/jtani">Jacopo Tani</a>, Heejin Ahn, Javier Alonso-Mora, Luca Carlone, Michal Cap, Yu Fan Chen, Changhyun Choi, Jeff Dusek, Daniel Hoehener, Shih-Yuan Liu, Michael Novitzky, Igor Franzoni Okuyama, Jason Pazis, Guy Rosman, Valerio Varricchio, Hsueh-Cheng Wang, Dmitry Yershov, Hang Zhao, Michael Benjamin, <a href="http://web.mit.edu/chrisc/www/Home.html">Christopher Carr</a>, <a href="https://eapsweb.mit.edu/people/zuber/">Maria Zuber</a>, <a href="http://karaman.mit.edu/">Sertac Karaman</a>, <a href="http://ares.lids.mit.edu/">Emilio Frazzoli</a>, <a href="http://www.mit.edu/ ddv/">Domitilla Del Vecchio</a>, <a href="http://danielarus.csail.mit.edu/">Daniela Rus</a>, <a href="http://www.mit.edu/ jhow/">Jonathan How</a>, <a href="https://marinerobotics.mit.edu/">John Leonard</a>, and <span class="author-ac">Andrea Censi</span>.</span>
 <strong class="title">Duckietown: an open, inexpensive and flexible platform for autonomy education and research.</strong>
