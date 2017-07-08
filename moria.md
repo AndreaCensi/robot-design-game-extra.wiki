@@ -9,4 +9,6 @@
 
 <hr class='instructions'/> <!-- edit only the text below -->
 
-No content here yet.
+http://lotr.wikia.com/wiki/Moria
+
+https://en.wikipedia.org/wiki/Moria_(Middle-earth)

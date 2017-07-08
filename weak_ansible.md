@@ -9,4 +9,4 @@
 
 <hr class='instructions'/> <!-- edit only the text below -->
 
-No content here yet.
+The Ansible is a fictional device in the world of [Ender's game](https://en.wikipedia.org/wiki/Ender%27s_Game).

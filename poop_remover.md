@@ -9,4 +9,9 @@
 
 <hr class='instructions'/> <!-- edit only the text below -->
 
-No content here yet.
+<!-- <img src='poop_remover.gif' style='width: 100%'/> -->
+
+<video style='width: 100%; height: auto' autoplay  loop="loop">
+<source src="http://i.imgur.com/ImKbhUX.mp4" type="video/mp4">
+</video>
+</div>

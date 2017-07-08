@@ -9,4 +9,6 @@
 
 <hr class='instructions'/> <!-- edit only the text below -->
 
-No content here yet.
+http://bdml.stanford.edu/Profiles/MarkCutkosky
+
+[Secrets of the gecko foot help robot climb](http://news.stanford.edu/news/2010/august/gecko-082410.html)

@@ -9,4 +9,8 @@
 
 <hr class='instructions'/> <!-- edit only the text below -->
 
-No content here yet.
+https://www.youtube.com/watch?v=I_A43pbCZj4
+
+https://www.youtube.com/watch?v=DIAzzfyBV94
+
+https://www.youtube.com/watch?v=Vc9iuQwqM6o

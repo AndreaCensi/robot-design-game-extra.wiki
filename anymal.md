@@ -9,4 +9,4 @@
 
 <hr class='instructions'/> <!-- edit only the text below -->
 
-No content here yet.
+http://www.rsl.ethz.ch/robots-media/anymal.html

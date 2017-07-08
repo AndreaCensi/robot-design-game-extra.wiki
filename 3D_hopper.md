@@ -9,4 +9,6 @@
 
 <hr class='instructions'/> <!-- edit only the text below -->
 
-No content here yet.
+http://www.ai.mit.edu/projects/leglab/robots/3D_hopper/3D_hopper.html
+
+https://www.youtube.com/watch?v=moENDzu_rS0

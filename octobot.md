@@ -9,4 +9,6 @@
 
 <hr class='instructions'/> <!-- edit only the text below -->
 
-No content here yet.
+https://www.youtube.com/watch?v=1vkQ3SBwuU4
+
+http://www.sciencemag.org/news/2016/08/octobot-world-s-first-soft-bodied-robot

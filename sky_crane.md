@@ -9,4 +9,8 @@
 
 <hr class='instructions'/> <!-- edit only the text below -->
 
-No content here yet.
+https://mars.nasa.gov/msl/mission/technology/insituexploration/edl/skycrane/
+
+https://en.wikipedia.org/wiki/Mars_Science_Laboratory#Sky_crane
+
+https://www.youtube.com/watch?v=p1WX0CATyn8

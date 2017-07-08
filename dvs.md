@@ -9,4 +9,6 @@
 
 <hr class='instructions'/> <!-- edit only the text below -->
 
+https://inilabs.com/products/dynamic-vision-sensors/
+
 https://www.youtube.com/watch?v=VbvJGQFCvGs

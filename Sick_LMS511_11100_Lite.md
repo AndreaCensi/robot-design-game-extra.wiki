@@ -9,4 +9,4 @@
 
 <hr class='instructions'/> <!-- edit only the text below -->
 
-No content here yet.
+https://www.sick.com/de/en/product-portfolio/detection-and-ranging-solutions/2d-lidar-sensors/lms5xx/c/g179651

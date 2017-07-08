@@ -9,4 +9,6 @@
 
 <hr class='instructions'/> <!-- edit only the text below -->
 
-No content here yet.
+https://en.wikipedia.org/wiki/Steven_M._LaValle
+
+http://msl.cs.illinois.edu/
