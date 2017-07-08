@@ -77,9 +77,9 @@ on the main site][contribute].
 
 [contribute]: http://robot-design.org/contribute
 
-# Decks
+# List of decks and booster packs produced so far
 
-These are the decks that were produced so far
-that have information in this wiki:
+These are the decks that were produced so far that have information in this wiki:
 
-- [July 2017](deck-3)
+- [July 2017 (RSS 2017 edition)](deck-3): 324 cards
+- [Booster pack for RSS 2017 workshop](deck-4) on [Automated Robot Design](http://minimality.mit.edu).
