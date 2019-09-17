@@ -65,9 +65,9 @@ Cards without a description: [1 Microwatt](1microwatt); [1 Milliwatt](1milliwatt
 
 
 
-Cards with a description: [**100-State DFA**](100dfa); [**Tensor Processing Unit**](tpu); [**TrueNorth Processor**](truenorth); [**Oracle**](oracle); [**Babelfish**](babelfish); [**Theory of Mind**](theory_of_mind); [**Blank computation card**](empty_computation).
+Cards with a description: [**Babelfish**](babelfish); [**Theory of Mind**](theory_of_mind); [**100-State DFA**](100dfa); [**Tensor Processing Unit**](tpu); [**TrueNorth Processor**](truenorth); [**Oracle**](oracle); [**Blank computation card**](empty_computation).
 
-Cards without a description: [One Transistor](1transistor); [Arduino Uno](arduino_uno); [Raspberry PI 3](raspberry_pi_2); [NVidia Jetson TK1](jetson_tk1); [FPGA](fpga); [Macbook Pro](macbook_pro); [Human Operator](operator); [The Cloud](cloud); [Infinite Computation](infinite_computation); [Pose Classification](human_pose_classification); [Movement Classification](human_movement_classification); [Intent Detector](intent_detection); [Affect Detector](affect_detector). Go and add interesting stuff! &#x1f646;
+Cards without a description: [Pose Classification](human_pose_classification); [Movement Classification](human_movement_classification); [Intent Detector](intent_detection); [Affect Detector](affect_detector); [One Transistor](1transistor); [Arduino Uno](arduino_uno); [Raspberry PI 3](raspberry_pi_2); [NVidia Jetson TK1](jetson_tk1); [FPGA](fpga); [Macbook Pro](macbook_pro); [Human Operator](operator); [The Cloud](cloud); [Infinite Computation](infinite_computation). Go and add interesting stuff! &#x1f646;
 
 
 ## Communication
@@ -112,16 +112,16 @@ Cards without a description: [Friend on IRB Committee](irb_approval); [Very Dedi
 
 Cards with a description: [**Blank special card**](empty_special).
 
-Cards without a description: [3D Printer](3dprinter); [Consciousness Infusion](consciousness); [AI Summer](ai_summer); [Ant-ifier](antifier); [2&#215; Multiplier](mult2); [5&#215; Multiplier](mult5); [10&#215; Multiplier](mult10); [&#8734; Multiplier](multinf). Go and add interesting stuff! &#x1f646;
+Cards without a description: [2&#215; Multiplier](mult2); [5&#215; Multiplier](mult5); [10&#215; Multiplier](mult10); [&#8734; Multiplier](multinf); [3D Printer](3dprinter); [Consciousness Infusion](consciousness); [AI Summer](ai_summer); [Ant-ifier](antifier). Go and add interesting stuff! &#x1f646;
 
 
 ## Platform
 
 
 
-Cards with a description: [**Spirit / Opportunity**](mars_exploration_rover); [**Sky Crane**](sky_crane); [**PR2**](pr2); [**Shakey**](shakey); [**3D Hopper**](3D_hopper); [**Titan XIII**](titanXIII); [**ACM-R5 Amphibious Snake**](ACMR5_snake); [**Gimball**](gimball); [**Dragon Runner**](dragon_runner); [**RoboBee**](robobee); [**Duckiebot**](duckiebot); [**Octobot**](octobot); [**ANYmal**](anymal); [**Roomba**](roomba); [**Golem**](golem); [**R2 Astromech Droid**](r2d2); [**AtlantikSolar**](atlantiksolar); [**Blank platform card**](empty_platform).
+Cards with a description: [**Spirit / Opportunity**](mars_exploration_rover); [**Sky Crane**](sky_crane); [**Shakey**](shakey); [**3D Hopper**](3D_hopper); [**Titan XIII**](titanXIII); [**ACM-R5 Amphibious Snake**](ACMR5_snake); [**Gimball**](gimball); [**Dragon Runner**](dragon_runner); [**RoboBee**](robobee); [**Duckiebot**](duckiebot); [**Octobot**](octobot); [**ANYmal**](anymal); [**Roomba**](roomba); [**Golem**](golem); [**R2 Astromech Droid**](r2d2); [**AtlantikSolar**](atlantiksolar); [**PR2**](pr2); [**Blank platform card**](empty_platform).
 
-Cards without a description: [Curiosity](curiosity); [Sojourner](sojourner); [Fish Robot](robofish); [Aibo](aibo); [Kiva Robot](kiva); [Spot Mini](spot_mini); [Atlas](atlas). Go and add interesting stuff! &#x1f646;
+Cards without a description: [Spot Mini](spot_mini); [Atlas](atlas); [Curiosity](curiosity); [Sojourner](sojourner); [Fish Robot](robofish); [Aibo](aibo); [Kiva Robot](kiva). Go and add interesting stuff! &#x1f646;
 
 
 ## Instant effect
@@ -130,7 +130,7 @@ Cards without a description: [Curiosity](curiosity); [Sojourner](sojourner); [Fi
 
 Cards with a description: [**Blank instant card**](empty_instant).
 
-Cards without a description: [Fundamental Theorem](fundamental_theorem); [Theory of Everything](everything16); [The Power of Friendship](the_power_of_friendship); [Competitive Collaboration](competitive_collaborations); [A Russian Did It in the 1960s](russian); [The Goal Posts Have Moved](goal_posts); [I Have an Idea!](do_research). Go and add interesting stuff! &#x1f646;
+Cards without a description: [I Have an Idea!](do_research); [Fundamental Theorem](fundamental_theorem); [Theory of Everything](everything16); [The Power of Friendship](the_power_of_friendship); [Competitive Collaboration](competitive_collaborations); [A Russian Did It in the 1960s](russian); [The Goal Posts Have Moved](goal_posts). Go and add interesting stuff! &#x1f646;
 
 
 ## Rewards
